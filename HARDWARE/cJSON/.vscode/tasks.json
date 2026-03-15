@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: gcc.exe 编译所有文件",
+            "command": "gcc",
+            "args": [
+                "-g",                    // 生成调试信息
+                "-O0",                   // 不优化，便于调试
+                "${workspaceFolder}/*.c", // 编译所有.c文件
+                "-o",
+                "${workspaceFolder}/main.exe",
+                "-I", "${workspaceFolder}" // 包含当前目录头文件
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "编译器: gcc.exe"
+        }
+    ]
+}
